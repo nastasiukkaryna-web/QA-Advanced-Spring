@@ -33,9 +33,9 @@ test('Повний життєвий цикл улюбленця (CRUD)', async (
     const deleteResponse = await request.delete(`/v2/pet/${petId}`);
     expect(deleteResponse.status()).toBe(200);
     console.log(' ✅ Котик успішно видалений!');
-
+ 
     // 4. VERIFY DELETED (GET) - Перевіряємо, що його більше немає
     const verifyDelete = await request.get(`/v2/pet/${petId}`);
     expect(verifyDelete.status()).toBe(404); // 404 Not Found - це саме те, що ми очікуємо
     console.log(' ✅ Перевірка підтвердила: котика більше немає (404 Not Found).');
-});
+}); 
